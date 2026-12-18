@@ -1,0 +1,161 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Suriya Prakash V — Doomsday Protocol</title>
+<meta name="claude:search" content="Cinematic sci-fi portfolio of Suriya Prakash V, an AI &amp; Data Science undergraduate and full stack developer. Browse nine projects, eight internships, skills and contact details in a dark crimson command-centre interface, with a resume-based assistant. Similar to a Doctor Doom themed developer portfolio.">
+<meta name="description" content="Portfolio of Suriya Prakash V — AI &amp; Data Science undergraduate, Full Stack Developer, Data Analyst.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Orbitron:wght@600;800&family=Space+Mono&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050505;--bg2:#151515;--a:#0A8F3C;--a2:#2EE672;--s:#BFC3C7;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px;height:100%}
+body{margin:0;background:var(--bg);color:var(--s);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3,.o{font-family:Orbitron,sans-serif;letter-spacing:.06em;color:#fff}.m{font-family:'Space Mono',monospace}
+#bg{position:fixed;inset:0;z-index:0;pointer-events:none}
+section,header,footer{position:relative;z-index:1}
+section{padding:90px 6vw;max-width:1200px;margin:auto}
+h2{font-size:clamp(1.4rem,3vw,2rem);margin:0 0 8px}h2 span{color:var(--a2)}
+.tag{color:var(--a2);font:12px 'Space Mono',monospace;letter-spacing:.2em}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:calc(10px + env(safe-area-inset-top,0px)) 5vw 10px;background:rgba(5,5,5,.85);backdrop-filter:blur(8px);border-bottom:1px solid #0a2a14}
+nav b{font:800 14px Orbitron;color:#fff}nav div{display:flex;gap:16px;overflow-x:auto}nav a{color:var(--s);text-decoration:none;font:11px 'Space Mono';white-space:nowrap}nav a:hover{color:var(--a2)}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--a),var(--a2));color:#fff;border:0;padding:12px 22px;font:600 12px Orbitron;letter-spacing:.12em;cursor:pointer;text-decoration:none;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%);margin:4px 6px 4px 0}
+.btn.g{background:transparent;color:var(--s);outline:1px solid #555;outline-offset:-1px}.btn:hover{filter:brightness(1.25)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #fff}
+/* intro */
+#intro{position:fixed;inset:0;z-index:100;background:#000;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;transition:opacity 1s}
+#portal{width:min(260px,60vw);aspect-ratio:1;border-radius:50%;border:3px solid var(--a2);box-shadow:0 0 60px var(--a2),inset 0 0 60px var(--a);margin-bottom:24px;animation:pop 2.2s ease-out both,spin 6s linear infinite;background:radial-gradient(circle,#000 40%,#003a14)}
+@keyframes pop{from{transform:scale(0);opacity:0}}@keyframes spin{to{filter:hue-rotate(10deg) brightness(1.3)}}
+#term{font:13px/1.9 'Space Mono';color:var(--a2);min-height:150px;text-align:left}#term i{color:#fff;font-style:normal}
+#fin{opacity:0;transition:opacity 1s}#fin.on{opacity:1}#skip{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));right:16px}
+/* hero */
+.hero{min-height:100vh;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding-top:100px}
+.hero h1{font-size:clamp(2rem,5vw,3.6rem);line-height:1.1;margin:8px 0}.hero h1 em{font-style:normal;color:var(--a2);text-shadow:0 0 24px var(--a)}
+.hero p.q{font-style:italic;max-width:520px}
+.pw{perspective:900px;position:relative;max-width:420px;margin:auto;width:100%}
+.frame{position:relative;border:2px solid var(--a2);padding:8px;background:linear-gradient(145deg,#8d908e,#2b2c2e 50%,#bfc3c7);box-shadow:0 0 50px rgba(46,230,114,.5),0 0 120px rgba(10,143,60,.3);transition:transform .15s;transform-style:preserve-3d;animation:enter 1.2s .2s both;clip-path:polygon(0 0,calc(100% - 28px) 0,100% 28px,100% 100%,28px 100%,0 calc(100% - 28px))}
+@keyframes enter{from{opacity:0;transform:translateY(40px) scale(.94)}}
+.frame img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 30%;filter:saturate(.95) contrast(1.03)}
+.frame:after{content:"";position:absolute;inset:8px;background:linear-gradient(180deg,transparent 70%,rgba(5,5,5,.75)),radial-gradient(circle at 50% 100%,rgba(10,143,60,.35),transparent 60%);pointer-events:none}
+.lab{position:absolute;z-index:3;background:rgba(5,5,5,.8);border:1px solid var(--a2);color:#fff;font:10px 'Space Mono';padding:4px 9px;letter-spacing:.12em;animation:fl 4s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-9px)}}
+/* about */
+.dash{display:grid;grid-template-columns:260px 1fr;gap:28px;border:1px solid #0a3a1c;background:linear-gradient(160deg,#151515,#0a0a0a);padding:24px;position:relative}
+.dash .frame{animation:none}.dash img{aspect-ratio:3/4;object-position:50% 30%}
+.rows div{display:flex;gap:12px;border-bottom:1px dashed #333;padding:8px 0;font:13px 'Space Mono';flex-wrap:wrap}.rows span{color:var(--a2);min-width:120px}.rows b{color:#fff;font-weight:400}
+.stamp{position:absolute;top:10px;right:14px;color:var(--a2);font:11px 'Space Mono';border:1px solid var(--a2);padding:2px 8px;transform:rotate(4deg)}
+/* arsenal */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:24px}
+.card{background:var(--bg2);border:1px solid #2a2a2a;padding:18px;transition:.3s;position:relative}.card:hover{border-color:var(--a2);box-shadow:0 0 24px rgba(46,230,114,.35);transform:translateY(-4px)}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}.chip{border:1px solid #444;padding:3px 10px;font:11px 'Space Mono';color:var(--s);transition:.2s}.card:hover .chip{border-color:var(--a);color:#fff;text-shadow:0 0 8px var(--a2)}
+.card h3{font-size:.9rem;margin:0;color:var(--a2)}
+/* projects */
+.pc{cursor:pointer;text-align:left;color:inherit;font:inherit;width:100%}.pc .n{font:800 2rem Orbitron;color:#0a3a1c}
+.st{font:10px 'Space Mono';padding:2px 8px;letter-spacing:.1em}.st.c{background:#0c3b1d;color:#6fe39a}.st.o{background:#4a3200;color:#ffc24d}
+.pc h3{color:#fff;font-size:.85rem;margin:6px 0}.pc p{font-size:14px;margin:6px 0}
+#modal{position:fixed;inset:0;z-index:80;background:rgba(5,5,5,.97);display:none;overflow:auto;padding:calc(70px + env(safe-area-inset-top,0px)) 6vw 40px}
+#modal.on{display:block;animation:mo .4s}@keyframes mo{from{clip-path:circle(0% at 50% 50%)}to{clip-path:circle(150% at 50% 50%)}}
+#modal .in{max-width:800px;margin:auto}#modal h2{font-size:clamp(1.3rem,4vw,2.2rem)}
+/* timeline */
+.tl{position:relative;margin-top:30px;padding-left:34px}.tl:before{content:"";position:absolute;left:8px;top:0;bottom:0;width:2px;background:linear-gradient(var(--a2),var(--a),transparent);box-shadow:0 0 10px var(--a2)}
+.ti{position:relative;margin-bottom:18px;cursor:pointer}.ti:before{content:"";position:absolute;left:-33px;top:20px;width:12px;height:12px;border-radius:50%;background:var(--a2);box-shadow:0 0 12px var(--a2)}
+.ti .d{display:none;margin-top:8px;font-size:14px}.ti.open .d{display:block}.ti h3{font-size:.85rem;margin:0}.ti small{color:var(--a2);font:11px 'Space Mono'}
+.hide{opacity:0;transform:translateY(24px);transition:1s}.show{opacity:1;transform:none}
+/* contact */
+form{display:grid;gap:12px}input,textarea{background:#0b0b0b;border:1px solid #333;color:#fff;padding:12px;font:14px Inter;width:100%}
+.cl a{color:var(--s);display:block;margin:6px 0;word-break:break-all}.two{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+footer{text-align:center;padding:30px;font:11px 'Space Mono';color:#666}
+/* ai */
+#ab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:60;width:58px;height:58px;border-radius:50%;border:2px solid var(--a2);background:#0b0b0b;color:#fff;font:800 11px Orbitron;cursor:pointer;box-shadow:0 0 20px var(--a2);animation:fl 3s infinite}
+#ai{position:fixed;right:14px;bottom:calc(86px + env(safe-area-inset-bottom,0px));z-index:60;width:min(360px,calc(100vw - 28px));height:min(480px,70vh);background:#0a0a0a;border:1px solid var(--a2);display:none;flex-direction:column;box-shadow:0 0 40px rgba(10,143,60,.5)}#ai.on{display:flex}
+#ai header{padding:10px 14px;border-bottom:1px solid #0a3a1c;font:800 12px Orbitron;color:#fff;display:flex;justify-content:space-between}
+#log{flex:1;overflow:auto;padding:12px;font-size:13px}.b{margin:6px 0;padding:8px 10px;max-width:90%}.b.a{background:#051a0c;border-left:2px solid var(--a2)}.b.u{background:#1c1c1c;margin-left:auto}
+#sg{display:flex;gap:6px;flex-wrap:wrap;padding:0 12px 8px}#sg button{background:0;border:1px solid #555;color:var(--s);font:10px 'Space Mono';padding:3px 8px;cursor:pointer}
+#ai form{grid-template-columns:1fr auto auto;padding:8px;gap:6px}#ai input{padding:8px}
+@media(max-width:820px){.hero,.dash,.two{grid-template-columns:1fr}.hero{padding-top:90px}.pw{order:-1;max-width:300px}nav b{display:none}.frame{transform:none!important}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div id="intro" role="dialog" aria-label="Introduction"><button class="btn g" id="skip">SKIP INTRO</button><div id="portal"></div><div id="term" class="m" aria-live="polite"></div>
+<div id="fin"><h2 class="o">WELCOME TO MY MULTIVERSE.</h2><button class="btn" id="enter">ENTER THE SYSTEM</button><a class="btn g" href="/resume" download>DOWNLOAD RESUME</a></div></div>
+<nav><b>S·DOOMSDAY</b><div><a href="#top">HOME</a><a href="#about">IDENTITY</a><a href="#arsenal">ARSENAL</a><a href="#missions">MISSIONS</a><a href="#exp">EXPERIENCE</a><a href="#certs">HONORS</a><a href="#contact">CONTACT</a></div></nav>
+<main id="top"><section class="hero"><div><div class="tag">// COMMAND CENTER · SYSTEM ONLINE</div><h1>SURIYA <em>PRAKASH V</em></h1>
+<div class="o" style="color:var(--s);font-size:clamp(.9rem,2vw,1.2rem)">AI &amp; DATA SCIENCE<br>FULL STACK DEVELOPER</div>
+<p class="q">“Building Intelligent Systems. Engineering Digital Experiences. Exploring the Future of AI.”</p>
+<a class="btn" href="#missions">EXPLORE MY UNIVERSE</a><a class="btn g" href="/resume" download>DOWNLOAD RESUME</a><a class="btn g" href="#contact">CONTACT ME</a></div>
+<div class="pw" id="pw"><div class="frame" id="fr"><img src="/static/images/suriya-profile.jpg" alt="Portrait of Suriya Prakash V" width="591" height="1280"></div>
+<span class="lab" style="top:8%;left:-6px">AI / ML</span><span class="lab" style="top:30%;right:-6px;animation-delay:.8s">FULL STACK</span><span class="lab" style="bottom:26%;left:-6px;animation-delay:1.6s">DATA SCIENCE</span><span class="lab" style="bottom:8%;right:-6px;animation-delay:2.4s">AGENTIC AI</span></div></section>
+<section id="about"><div class="tag">// 01</div><h2>CLASSIFIED <span>IDENTITY</span></h2><br>
+<div class="dash"><span class="stamp">VERIFIED</span><div class="frame"><img src="/static/images/suriya-profile.jpg" alt="Suriya Prakash V" width="591" height="1280"></div><div>
+<div class="rows"><div><span>NAME</span><b>SURIYA PRAKASH V</b></div><div><span>EDUCATION</span><b>B.TECH AI &amp; DATA SCIENCE</b></div><div><span>COLLEGE</span><b>JANSONS INSTITUTE OF TECHNOLOGY</b></div><div><span>GRADUATION</span><b>2028 (EXPECTED)</b></div><div><span>LOCATION</span><b>COIMBATORE, INDIA</b></div><div><span>LANGUAGES</span><b>English, Tamil, Telugu, Malayalam</b></div></div>
+<p>Motivated Artificial Intelligence and Data Science undergraduate with hands-on experience across Web Development, Full Stack Development, Data Analytics, Cloud Computing, and Machine Learning. Passionate about building scalable and intelligent applications.</p></div></div></section>
+<section id="arsenal"><div class="tag">// 02</div><h2>TECHNOLOGY <span>ARSENAL</span></h2><div class="grid" id="ag"></div></section>
+<section id="missions"><div class="tag">// 03</div><h2><span>MISSIONS</span> — PROJECT SHOWCASE</h2><p>Select a mission to open its dossier.</p><div class="grid" id="pg"></div></section>
+<section id="exp"><div class="tag">// 04</div><h2>CAREER <span>TIMELINE</span></h2><p>Eight internships. Tap an entry to expand.</p><div class="tl" id="tl"></div></section>
+<section id="certs"><div class="tag">// 05</div><h2>CERTIFICATIONS &amp; <span>ACHIEVEMENTS</span></h2><div class="grid" id="cg"></div><div class="card" style="margin-top:16px"><h3>ACHIEVEMENTS</h3><ul><li>Completed multiple internships in Web Development, Full Stack Development, Data Analytics, and Cloud Computing.</li><li>Developed AI-powered web applications and intelligent software systems across healthcare, agriculture, and civic domains.</li><li>Participated in hackathons and software development projects; strong grounding in Data Analytics and ML concepts.</li></ul></div></section>
+<section id="contact"><div class="tag">// 06 · TRANSMISSION CENTER</div><h2>ESTABLISH <span>CONNECTION.</span></h2><br><div class="two"><div class="cl card"><h3>CHANNELS</h3><a href="mailto:suriyaprakash282007@gmail.com">✉ suriyaprakash282007@gmail.com</a><a href="https://www.linkedin.com/in/suriya-prakash-v-ab3ba634a" target="_blank" rel="noopener">in LinkedIn — suriya-prakash-v</a><a href="https://github.com/suriyaprakash282007-rgb" target="_blank" rel="noopener">⌥ GitHub — suriyaprakash282007-rgb</a></div>
+<form id="cf"><input id="cn" placeholder="Your name" aria-label="Your name" required><input id="ce" type="email" placeholder="Your email" aria-label="Your email" required><textarea id="cm" rows="4" placeholder="Message" aria-label="Message" required></textarea><button class="btn" type="submit">TRANSMIT</button><small id="cs" class="m"></small></form></div></section></main>
+<footer>© 2026 SURIYA PRAKASH V · DOOMSDAY PROTOCOL</footer>
+<div id="modal" role="dialog" aria-modal="true"><div class="in"><button class="btn g" id="mc">✕ CLOSE</button><div id="mb"></div></div></div>
+<button id="ab" aria-label="Open DOOMSDAY AI">AI</button>
+<div id="ai" role="dialog" aria-label="DOOMSDAY AI chat"><header><span>DOOMSDAY AI</span><span class="m" style="color:var(--a2)">ONLINE</span></header><div id="log" aria-live="polite"></div><div id="sg"></div><form id="af"><input id="aq" placeholder="Ask about Suriya…" aria-label="Ask a question"><button class="btn" style="margin:0;padding:8px 12px" type="submit">SEND</button><button class="btn g" style="margin:0;padding:8px 10px" type="button" id="mic" aria-label="Voice input">🎤</button></form></div>
+<script>
+const $=s=>document.querySelector(s);
+const ARS=[["PROGRAMMING",["Java","Python","JavaScript","SQL"]],["FRONTEND",["HTML5","CSS3","Bootstrap","React.js"]],["BACKEND",["Node.js","Spring Boot","REST APIs"]],["DATABASE",["MySQL","MongoDB"]],["AI & DATA",["Machine Learning","Pandas","NumPy","Power BI","Data Visualization"]],["TOOLS",["Git","GitHub","VS Code","Android Studio","Postman","Microsoft Excel"]]];
+const PR=[
+["FoodSave — Leftover Food Redistribution Platform","Web platform connecting restaurants, households, NGOs, and volunteers; donation, pickup scheduling, and admin dashboard.","Java, Spring Boot, React, MySQL, HTML, CSS, JS","Full Stack · Social Impact",1],
+["Public Complaint Text Analyzer","AI-powered complaint analysis platform classifying complaints and sentiment with analytical dashboards for public agencies.","Python, NLP, AWS Comprehend, React","NLP · Civic Tech",1],
+["AI-Based Face Recognition Biometric Authentication System","Real-time facial authentication using computer vision, facial feature extraction, and face matching to identify registered users through webcam input.","Python, OpenCV, face_recognition, NumPy","Computer Vision · Security",1],
+["Hand Gesture to Text Recognition System","Real-time hand gesture recognition using MediaPipe landmark detection and computer vision, converting gestures into readable text.","Python, OpenCV, MediaPipe, NumPy","Computer Vision · Accessibility",1],
+["Password Strength Checker & Hashing Tool","Python tool that checks password strength and flags weak passwords using security rules; implements SHA-256 hashing and validation to demonstrate secure password handling.","Python, Streamlit, hashlib, RegEx, Cryptographic Hashing","Cybersecurity",1],
+["Workspace & Notion Assistant — Agentic AI","AI assistant to manage Notion workspaces using natural language: automated page creation, note search and task updates via MCP and the Notion API, with LLM agents executing multi-step tasks.","Python, LLMs, Agentic AI, MCP, Notion API, REST APIs","Agentic AI · Productivity",0],
+["Sentiment Analysis & Text Categorization Toolkit","LLM-powered toolkit that analyzes text sentiment (positive, negative, neutral) and automatically categorizes text, with CSV-based data analysis.","Python, LLMs, NLP, Hugging Face Transformers, Streamlit, Pandas","LLM · NLP",0],
+["Legal AI Assistant — RAG Project","AI legal assistant that analyzes and retrieves information from legal documents using RAG pipelines, semantic search, and LLMs to identify clauses, potential risks, and relevant information.","Python, RAG, LangChain, LLMs, Vector Database, FAISS, Streamlit","RAG · Legal AI",0],
+["Answer Sheet Validator","AI-assisted answer sheet validation using OCR to automate evaluation and improve grading accuracy.","Python, React, OCR, OpenCV, HTML, CSS, JS","OCR · EdTech",0]];
+const EX=[["Full Stack Developer Intern","iStudio","3 months","Built full-stack web apps using React frontend, Java backend APIs, MySQL integration, CRUD operations, and API testing with Git."],
+["Web Development Intern","Axlero Solutions","3 months","Building responsive frontend components using HTML/CSS/JS/React and integrating backend REST APIs in an Agile environment."],
+["Web Development Intern","Developers Arena","3 months","Developing dynamic, responsive web applications and optimizing website performance; collaborating via GitHub."],
+["Web Development Intern","Ether Services","1 month","Designed responsive business websites and reusable frontend components; improved performance, UX, and cross-browser testing."],
+["Cloud Computing Intern","Appin Technology","1 month","Learned cloud service models (IaaS, PaaS, SaaS), cloud security, virtualization, and scalable infrastructure."],
+["Web Development Intern","Thamizhan Skills","1 month","Built responsive web pages with modern web technologies; improved accessibility and UI polish."],
+["Data Science Intern","Swynex Technologies","1 month","Python, Pandas, NumPy, data preprocessing, exploratory data analysis (EDA), data visualization, and machine learning fundamentals."],
+["Data Analyst Intern","Appin Technology","1 month","Python, SQL, Microsoft Excel, Power BI, data cleaning, data visualization, dashboard creation, and extracting business insights."]];
+const CE=["Web Development Internship – Appin Technology","Cloud Computing Internship – Appin Technology","Web Development Internship – Ether Services","Web Development Internship – Thamizhan Skills","Full Stack Development Internship – iStudio","Web Development Internship – Axlero Solutions","Web Development Internship – Developers Arena","IBM SkillsBuild Certification","Supply Chain Management Fundamentals","Frontend Web Development Certification"];
+const E=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+$('#ag').innerHTML=ARS.map(a=>`<div class="card"><h3>${E(a[0])}</h3><div class="chips">${a[1].map(c=>`<span class="chip">${E(c)}</span>`).join('')}</div></div>`).join('');
+$('#pg').innerHTML=PR.map((p,i)=>`<button class="card pc" data-i="${i}"><div class="n">00${i+1}</div><span class="st ${p[4]?'c':'o'}">${p[4]?'COMPLETED':'ONGOING'}</span><h3>${E(p[0])}</h3><p>${E(p[1].split(';')[0].split(',')[0].slice(0,110))}…</p><div class="m" style="font-size:11px;color:var(--a2)">${E(p[3])}</div><div class="m" style="margin-top:8px;font-size:11px">EXPLORE MISSION ›</div></button>`).join('');
+$('#tl').innerHTML=EX.map((e,i)=>`<div class="card ti hide" tabindex="0" role="button" aria-expanded="false"><small>${E(e[2])}</small><h3>${E(e[0])} — ${E(e[1])}</h3><div class="d">${E(e[3])}</div></div>`).join('');
+$('#cg').innerHTML=CE.map(c=>`<div class="card" style="border-color:#0a3a1c"><span class="tag">◈ CERTIFIED</span><div style="color:#fff;margin-top:6px;font-size:14px">${E(c)}</div></div>`).join('');
+document.querySelectorAll('.ti').forEach(t=>{const f=()=>{t.classList.toggle('open');t.setAttribute('aria-expanded',t.classList.contains('open'))};t.onclick=f;t.onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();f()}}});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.1});document.querySelectorAll('.hide').forEach(x=>io.observe(x));
+/* modal */
+const M=$('#modal');document.querySelectorAll('.pc').forEach(b=>b.onclick=()=>{const p=PR[b.dataset.i];$('#mb').innerHTML=`<div class="tag">MISSION 00${+b.dataset.i+1}</div><h2>${E(p[0])}</h2><span class="st ${p[4]?'c':'o'}">${p[4]?'COMPLETED':'ONGOING'}</span><p>${E(p[1])}</p><h3 style="font-size:.8rem;color:var(--a2)">CATEGORY</h3><p>${E(p[3])}</p><h3 style="font-size:.8rem;color:var(--a2)">TECH STACK</h3><div class="chips">${p[2].split(', ').map(c=>`<span class="chip">${E(c)}</span>`).join('')}</div><p class="m" style="margin-top:24px;font-size:12px">Repository and live demo links: not published yet. See <a style="color:var(--a2)" href="https://github.com/suriyaprakash282007-rgb" target="_blank" rel="noopener">GitHub profile</a>.</p>`;M.classList.add('on');$('#mc').focus()});
+const cm=()=>M.classList.remove('on');$('#mc').onclick=cm;addEventListener('keydown',e=>{if(e.key=='Escape')cm()});
+/* tilt */
+const fr=$('#fr');$('#pw').addEventListener('mousemove',e=>{if(innerWidth<821)return;const r=e.currentTarget.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;fr.style.transform=`rotateY(${x*14}deg) rotateX(${-y*14}deg)`});$('#pw').addEventListener('mouseleave',()=>fr.style.transform='');
+/* particles */
+const cv=$('#bg'),cx=cv.getContext('2d');let W,H,P=[];const rs=()=>{W=cv.width=innerWidth;H=cv.height=innerHeight};rs();addEventListener('resize',rs);
+for(let i=0;i<(innerWidth<700?35:80);i++)P.push({x:Math.random()*2e3,y:Math.random()*2e3,r:Math.random()*1.8+.4,v:Math.random()*.5+.15});
+(function d(){cx.clearRect(0,0,W,H);for(const p of P){p.y-=p.v;if(p.y<0){p.y=H;p.x=Math.random()*W}cx.fillStyle='rgba(46,230,114,.6)';cx.beginPath();cx.arc(p.x%W,p.y,p.r,0,7);cx.fill()}requestAnimationFrame(d)})();
+/* intro */
+const L=["INITIALIZING DOOMSDAY PROTOCOL...","SCANNING MULTIVERSE...","IDENTITY VERIFIED.","USER: <i>SURIYA PRAKASH V</i>","SYSTEM STATUS: <i>ONLINE.</i>"];let k=0,T=[];
+function out(){$('#intro').style.opacity=0;setTimeout(()=>{$('#intro').style.display='none'},1000)}
+L.forEach((l,i)=>T.push(setTimeout(()=>{$('#term').insertAdjacentHTML('beforeend','&gt; '+l+'<br>')},900+i*900)));
+T.push(setTimeout(()=>$('#fin').classList.add('on'),900+L.length*900));
+$('#skip').onclick=$('#enter').onclick=()=>{T.forEach(clearTimeout);out()};
+
+$('#cf').onsubmit=async e=>{e.preventDefault();const d={name:$('#cn').value,email:$('#ce').value,message:$('#cm').value};$('#cs').textContent='Transmitting…';try{const r=await fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)});if(!r.ok)throw 0;$('#cs').textContent='Transmission received. ✔';e.target.reset()}catch(x){$('#cs').textContent='Opening your email app…';location.href=`mailto:suriyaprakash282007@gmail.com?subject=Portfolio%20message%20from%20${encodeURIComponent(d.name)}&body=${encodeURIComponent(d.message+'\n\n— '+d.name+' ('+d.email+')')}`}};
+/* assistant: answers only from the resume */
+const KB=[[/project|mission|built|work/,"Suriya has nine projects. Completed: FoodSave, Public Complaint Text Analyzer, Face Recognition Biometric Authentication, Hand Gesture to Text, Password Strength Checker & Hashing Tool. Ongoing: Workspace & Notion Assistant (Agentic AI), Sentiment Analysis & Text Categorization Toolkit, Legal AI Assistant (RAG), Answer Sheet Validator."],
+[/skill|tech|stack|language|tool|know/,"Programming: Java, Python, JavaScript, SQL. Web: HTML5, CSS3, Bootstrap, React.js, Node.js, REST APIs. Backend/DB: Spring Boot, MySQL, MongoDB. AI/Data: Machine Learning, Pandas, NumPy, Power BI, Data Visualization. Tools: Git, GitHub, VS Code, Android Studio, Postman, Excel."],
+[/intern|experience|job|career/,"Eight internships: Full Stack Developer at iStudio (3 mo), Web Development at Axlero Solutions (3 mo), Developers Arena (3 mo), Ether Services (1 mo), Thamizhan Skills (1 mo), Cloud Computing at Appin Technology (1 mo), Data Science at Swynex Technologies (1 mo), and Data Analyst at Appin Technology (1 mo)."],
+[/educat|college|study|degree|graduat|univers/,"B.Tech in Artificial Intelligence and Data Science at Jansons Institute of Technology, Coimbatore. Expected graduation: 2028."],
+[/contact|email|mail|linkedin|github|reach|hire/,"Email: suriyaprakash282007@gmail.com · LinkedIn: linkedin.com/in/suriya-prakash-v-ab3ba634a · GitHub: github.com/suriyaprakash282007-rgb. You can also use the contact form on this page."],
+[/who|about|profile|yourself|suriya/,"Suriya Prakash V is an AI & Data Science undergraduate from Coimbatore with experience in web and full stack development, data analytics, cloud computing and machine learning, passionate about scalable, AI-powered applications."],
+[/cert|achiev|award|hackathon/,"Certifications include IBM SkillsBuild, Supply Chain Management Fundamentals, Frontend Web Development, and internship certificates from Appin Technology, Ether Services, Thamizhan Skills, iStudio, Axlero Solutions and Developers Arena."]];
+const lg=$('#log');function say(t,c){const d=document.createElement('div');d.className='b '+c;lg.appendChild(d);if(c=='u'){d.textContent=t;lg.scrollTop=1e9;return}let i=0;const iv=setInterval(()=>{d.textContent=t.slice(0,++i);lg.scrollTop=1e9;if(i>=t.length)clearInterval(iv)},12)}
+function localAns(q){const l=q.toLowerCase();const m=KB.find(k=>k[0].test(l));return m?m[1]:"I can only answer from Suriya’s resume: profile, projects, skills, internships, education or contact details."}
+async function ask(q){say(q,'u');try{const r=await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:q,history:HIST.slice(-6)})});if(!r.ok)throw 0;const j=await r.json();HIST.push({role:'user',content:q},{role:'assistant',content:j.reply});say(j.reply,'a')}catch(x){say(localAns(q),'a')}}
+const HIST=[];
+say("DOOMSDAY AI online. Ask me about Suriya’s profile, projects, skills, internships, education or contact details.",'a');
+$('#sg').innerHTML=["Projects","Skills","Internships","Education","Contact"].map(s=>`<button>${s}</button>`).join('');$('#sg').onclick=e=>{if(e.target.tagName=='BUTTON')ask(e.target.textContent)};
+$('#af').onsubmit=e=>{e.preventDefault();const v=$('#aq').value.trim();if(v){ask(v);$('#aq').value=''}};
+$('#ab').onclick=()=>$('#ai').classList.toggle('on');
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR)$('#mic').style.display='none';else $('#mic').onclick=()=>{try{const r=new SR();r.onresult=e=>ask(e.results[0][0].transcript);r.start()}catch(x){}};
+</script></body></html>
